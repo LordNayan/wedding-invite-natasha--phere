@@ -181,11 +181,6 @@ export default function Home() {
                 <div className="schedule__card">
                   <img src={card.image} alt={card.title} loading="lazy" />
                 </div>
-                {"locationUrl" in card && (
-                  <a className="schedule__location" href={card.locationUrl} target="_blank" rel="noopener noreferrer">
-                    📍 {c.rsvp.directionsLabel}
-                  </a>
-                )}
               </Reveal>
             ))}
           </div>

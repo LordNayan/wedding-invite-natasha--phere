@@ -23,7 +23,7 @@ export const siteConfig = {
     // OG-specific overrides (used for WhatsApp / iMessage / social previews)
     ogTitle: "You're Invited 💍 Natasha & Nayan's Wedding",
     ogDescription:
-      "Join us as we celebrate the wedding of Natasha & Nayan — 24th–25th October, 2026 · JMD Resort, Mandav.",
+      "Join us as we celebrate the wedding of Natasha & Nayan — 25th October, 2026 · JMD Resort, Mandav.",
     ogImage: "/assets/og_image.jpeg",
     siteName: "Natasha & Nayan",
   },
@@ -60,14 +60,14 @@ export const siteConfig = {
     backgroundImage: "/assets/hero-bg.webp",
     kicker: "WE ARE GETTING MARRIED",
     saveTheDate: "SAVE THE DATE",
-    dateLine: "24th-25th October, 2026",
+    dateLine: "25th October, 2026",
     location: "JMD Resort, Mandav",
   },
 
   /* ---------- Countdown ---------- */
   countdown: {
     // ISO date/time of the wedding (local). Drives the live countdown.
-    targetDate: "2026-10-24T15:00:00+05:30",
+    targetDate: "2026-10-25T15:00:00+05:30",
     heading: "THE COUNTDOWN BEGINS",
     footnote: "Until our forever begins",
     thankYou: "Looking forward to your gracious prescence. See you super soon!",
@@ -130,7 +130,7 @@ export const siteConfig = {
     contentImage: "/assets/wedding-content.webp",
     eyebrow: "SCHEDULE OF EVENTS",
     subheading: "A CELEBRATION OF LOVE, FAITH & FOREVER",
-    dateLabel: "24th-25th October, 2026",
+    dateLabel: "25th October, 2026",
     title: "Wedding",
     time: "3:00 PM",
     venueLabel: "Venue:",
